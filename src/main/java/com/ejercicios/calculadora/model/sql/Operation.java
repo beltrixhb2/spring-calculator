@@ -31,7 +31,7 @@ public class Operation {
     private Float minuend;
 
     @ElementCollection
-    private List<Float> substrahends;
+    private List<Float> subtrahends;
 
     private Float dividend;
     private Float divisor;
